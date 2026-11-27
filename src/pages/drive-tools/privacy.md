@@ -17,7 +17,8 @@ The apps request only the `https://www.googleapis.com/auth/drive.file` scope. Wi
 ## How the data is used, stored and shared
 
 - Data is used only to back up, store and restore the owner's own files.
-- OAuth tokens are stored only on the owner's server, readable only by the account that runs the tool.
+- Data moves only between the owner's server and the owner's Google Drive; only the owner can access it.
+- OAuth tokens are kept in rclone's configuration file on the owner's server and are not shared.
 - No data is sold, shared with third parties, used for advertising or used to train AI or machine-learning models.
 - The apps' use of information received from Google APIs adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
 
@@ -27,4 +28,4 @@ Access can be revoked at any time from the Google Account page "Third-party apps
 
 ## Contact
 
-Through the contact links on [www.dokunira.com](https://www.dokunira.com/). Overview of the tools: [/drive-tools](/drive-tools).
+Via the owner's GitHub profile, [github.com/dokunira](https://github.com/dokunira). Overview of the tools: [/drive-tools](/drive-tools).
